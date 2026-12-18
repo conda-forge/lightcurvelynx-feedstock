@@ -1,5 +1,5 @@
 {% set name = "lightcurvelynx" %}
-{% set version = "0.8.4" %}
+{% set version = "0.8.5" %}
 {% set python_min = "3.11" %}
 
 package:
@@ -7,8 +7,8 @@ package:
   version: {{ version }}
 
 source:
-  url: https://files.pythonhosted.org/packages/db/40/c02e4328f60270dccab94822537aec537f36475cf9153a7e0937950260ec/lightcurvelynx-{{ version }}.tar.gz
-  sha256: 7203b2eb9b0f75fc7e26bf4a817f7b02f9e04e9cacaef02ef58b02021a2dab98
+  url: https://files.pythonhosted.org/packages/89/0b/c392053738cac1b9dc28c0d9d1d95038307ac1d1d625e5c7d7e70c0c0591/lightcurvelynx-{{ version }}.tar.gz
+  sha256: 41e1ea4b734af23a49649183ab5df4b82c8e038de2a674e6684e48b04981e258
 
 build:
   noarch: python
